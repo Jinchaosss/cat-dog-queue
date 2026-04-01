@@ -1,0 +1,10 @@
+{
+    "name": "cat-dog-queue",
+    "type": "2d",
+    "version": "4.0.0",
+    "uuid": "0121ea52-3aa2-489b-89be-8f40c1a5a69e",
+    "creator": {
+        "version": "4.0.0",
+        "dependencies": {}
+    }
+}

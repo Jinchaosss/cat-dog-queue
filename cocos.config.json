@@ -1,0 +1,44 @@
+{
+    "version": "1.0.0",
+    "builder": {
+        "platforms": {
+            "web-mobile": {
+                "outputName": "web-mobile",
+                "packages": {
+                    "web-mobile": {
+                        "useWebGPU": false,
+                        "orientation": "portrait",
+                        "embedWebDebugger": false,
+                        "polyfills": {
+                            "asyncFunctions": true
+                        },
+                        "buildPath": "project://build",
+                        "outputName": "web-mobile",
+                        "mainBundleCompressionType": "merge_dep",
+                        "platform": "web-mobile",
+                        "debug": true,
+                        "sourceMaps": true,
+                        "startScene": "62e5bc43-c8e0-4d0c-893b-bf883f651ef6"
+                    }
+                }
+            }
+        },
+        "common": {
+            "platform": "web-mobile",
+            "name": "cat-dog-queue",
+            "buildPath": "project://build",
+            "debug": true,
+            "buildMode": "normal",
+            "md5Cache": false,
+            "skipCompressTexture": true,
+            "sourceMaps": true,
+            "polyfills": {
+                "asyncFunctions": true
+            },
+            "experimentalEraseModules": false,
+            "startSceneAssetBundle": false,
+            "mainBundleCompressionType": "merge_dep",
+            "startScene": "62e5bc43-c8e0-4d0c-893b-bf883f651ef6"
+        }
+    }
+}
